@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+     <header style="padding: 0;">
+        <ul style="margin: 0; padding: 12px 0px; list-style: none;">
+            <li style="display: inline-block; margin-right: 10px;"><a href="index.html" style="text-decoration: none; font-size: 18px; color: black;">Home</a></li>
+            <li style="display: inline-block; margin-right: 10px;"><a href="index.html#about-us" style="text-decoration: none; font-size: 18px; color: black;">About me</a></li>
+            <li style="display: inline-block; margin-right: 10px;"><a href="album.html" style="text-decoration: none; font-size: 18px; color: black;">Album</a></li>
+            <li style="display: inline-block; margin-right: 10px;"><a href="contact.html" style="text-decoration: none; font-size: 18px; color: black;">Contact</a></li>
+        </ul>
+    </header>
+    <main>
+        <section style="width: 100%">
+        <img
+          src="/images/hp-05.jpeg"
+          style="
+            width: 50%;
+            height: 10%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+          "
+          alt=""
+        />
+      </section>
+      <section>
+        <h3 style="font-size: 24px; margin-bottom: 10px">Contact Us</h3>
+        <div>
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <a href="https://maps.app.goo.gl/9W5yT2j7NP8QNQjg9" target="_blank">99 Dhammazedi Road</a>
+            </div>
+            <div style="margin-top: 10px;">
+                <i class="fa-solid fa-phone-volume"></i>
+                <a href="tel:09778719947">09778719947</a>
+            </div>
+            <div style="margin-top: 10px;">
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:zawminnaingtun@gmail.com">zawminnaingtun@gmail.com</a>
+            </div>
+            <div style="margin-top: 10px;">
+                <i class="fa-brands fa-facebook"></i>
+                <a href="https://www.facebook.com/zawminnaingtun" target="_blank">zawminnaingtun-facebook</a>
+            </div>
+            <div style="margin-top: 10px;">
+                <i class="fa-brands fa-square-youtube"></i>
+                <a href="https://www.youtube.com/zawminnaingtun" target="_blank">zawminnaingtun-youtube</a>
+            </div>
+            <div style="margin-top: 10px;">
+                <i class="fa-brands fa-wikipedia-w"></i>
+                <a href="https://en.wikipedia.org/wiki/Zaw_Min_Naing_Tun" target="_blank">zawminnaingtun-wikipedia</a>
+            </div>
+            <div style="margin-top: 10px;">
+                <i class="fa-brands fa-square-whatsapp"></i>
+                <a href="https://wa.me/09778719947" target="_blank">zawminnaingtun-whatsapp</a>
+            </div>
+        </div>
+      </section>
+      <section style="margin-top: 30px; margin-bottom: 50px; width: 50%;">
+        <fieldset>
+            <legend>Contact Form</legend>
+            <form action="" method="get">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" name="name" style="width: 50%; padding: 5px;" id="name" placeholder="Enter your name" required pattern=".{3,20}" title="Please enter name between 3 and 20 characters">
+                </div>
+                <div style="margin-top: 10px;">
+                    <label for="phone">Phone:</label>
+                     <input type="tel" style="width: 50%; padding: 5px;" name="phone" id="phone" placeholder="Enter your phone number" pattern="[0-9]{5,11}" required minlength="5" maxlength="11" inputmode="numeric" title="Please enter Phone Number">
+                </div>
+                <div style="margin-top: 10px;">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" style="width: 50%; padding: 5px;" id="email" placeholder="Enter your email" required pattern=".*@outlook\.com$" title="Please enter Email in outlook.com format (e.g. example@outlook.com)">
+                </div>
+                <div style="margin-top: 10px;">
+                    <label for="email">Color:</label>
+                    <input type="color" name="custom-color" style="width: 50%; padding: 5px;" id="custom-color" placeholder="Enter your custom color" required>
+                </div>
+                <div style="margin-top: 10px;">
+                    <label for="email">File:</label>
+                    <input type="file" name="custom-file" style="width: 50%; padding: 5px;" id="custom-file" placeholder="Enter your custom file (PDF format only)" accept=".pdf" title="Please enter file in PDF format only" required>
+                </div>
+                <button style="margin-top: 10px; padding: 5px 10px;" type="submit">Submit</button>
+                <button style="margin-top: 10px; padding: 5px 10px;" type="reset">Reset</button>
+        </fieldset>
+      </section>
+      <section style="margin-top: 20px; width: 100%;">
+            <table style="width: 100%;">
+                <tr style="width: 100%;">
+                    <th style="font-size: 24px; margin-bottom: 10px; width: 30%;"> 
+                        <i class="fa-solid fa-newspaper"></i>
+                        News
+                    </th>
+                    <th style="font-size: 24px; margin-bottom: 10px; width: 40%;"> 
+                        <i class="fa-solid fa-location-dot"></i>
+                        Map
+                    </th>
+                    <th style="font-size: 24px; margin-bottom: 10px; width: 30%;"> 
+                        <i class="fa-brands fa-square-youtube"></i>
+                        Youtube
+                    </th>
+                </tr>
+                <tr style="width: 100%;">
+                    <td style="width: 30%;">
+                        <ul style="width: 100%;">
+                            <li>Sample News 01</li>
+                            <li>Sample News 02</li>
+                            <li>Sample News 03</li>
+                            <li>Sample News 04</li>
+                        </ul>
+                    </td>
+                    <td style="width: 40%;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.421662626321!2d96.14101707520867!3d16.80542508398598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1eb5b1902ebcf%3A0x702d7a93c7a45a71!2s99%20Dhammazedi%20Road%2C%20Yangon%2C%20Myanmar%20(Burma)!5e0!3m2!1sen!2s!4v1761142719283!5m2!1sen!2s" width="100%"  height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </td>
+                    <td style="width: 30%;">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/FP0XE5Ao2u0" title="12.DISS TRACK" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                </tr>
+            </table>
+        </section>
+    </main>
+    <footer style="background-color: gray; text-align: center; padding: 5px 0px; color: white;">
+        <p>Copyright &copy; 2025 Hlwan Paing</p>
+    </footer>
+</body>
+</html>
